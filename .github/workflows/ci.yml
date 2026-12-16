@@ -37,6 +37,8 @@ jobs:
       - name: Data and method tests
         run: pytest -q
       - name: Committed tables match a fresh build
-        run: git diff --exit-code --stat -- data/marts docs/key_numbers.md
+        run: |
+          git diff --exit-code --stat -- data/marts docs/key_numbers.md ':!*.gz'
+          diff <(git show HEAD:data/marts/fact_earthquakes.csv.gz | gunzip) <(gunzip -c data/marts/fact_earthquakes.csv.gz)
       - name: PostGIS warehouse, spatial join and data checks
         run: python -m disaster.load_db
