@@ -1,0 +1,242 @@
+iso3,country,continent,region,population,income_group,flood_monitored
+ZWE,Zimbabwe,Africa,Eastern Africa,14645468,Low income,True
+ZMB,Zambia,Africa,Eastern Africa,17861030,Lower middle income,True
+YEM,Yemen,Asia,Western Asia,29161922,Lower middle income,True
+VNM,Vietnam,Asia,South-Eastern Asia,96462106,Lower middle income,True
+VEN,Venezuela,South America,South America,28515829,Upper middle income,True
+VAT,Vatican,Europe,Southern Europe,825,High income: nonOECD,False
+VUT,Vanuatu,Oceania,Melanesia,299882,Lower middle income,False
+UZB,Uzbekistan,Asia,Central Asia,33580650,Lower middle income,False
+URY,Uruguay,South America,South America,3461734,Upper middle income,False
+FSM,Micronesia,Oceania,Micronesia,113815,Lower middle income,False
+MHL,Marshall Is.,Oceania,Micronesia,58791,Lower middle income,False
+MNP,N. Mariana Is.,Oceania,Micronesia,57216,High income: nonOECD,False
+VIR,U.S. Virgin Is.,North America,Caribbean,106631,High income: nonOECD,False
+GUM,Guam,Oceania,Micronesia,167294,High income: nonOECD,False
+ASM,American Samoa,Oceania,Polynesia,55312,Upper middle income,False
+PRI,Puerto Rico,North America,Caribbean,3193694,High income: nonOECD,False
+USA,United States of America,North America,Northern America,328239523,High income: OECD,False
+SGS,S. Geo. and the Is.,Seven seas (open ocean),Seven seas (open ocean),30,Low income,False
+IOT,Br. Indian Ocean Ter.,Seven seas (open ocean),Seven seas (open ocean),3000,High income: nonOECD,False
+SHN,Saint Helena,Seven seas (open ocean),Western Africa,4534,Lower middle income,False
+PCN,Pitcairn Is.,Oceania,Polynesia,54,Low income,False
+AIA,Anguilla,North America,Caribbean,14731,Upper middle income,False
+FLK,Falkland Is.,South America,South America,3398,High income: OECD,False
+CYM,Cayman Is.,North America,Caribbean,64948,High income: nonOECD,False
+BMU,Bermuda,North America,Northern America,63918,High income: nonOECD,False
+VGB,British Virgin Is.,North America,Caribbean,30030,High income: OECD,False
+TCA,Turks and Caicos Is.,North America,Caribbean,38191,High income: nonOECD,False
+MSR,Montserrat,North America,Caribbean,4649,Lower middle income,False
+JEY,Jersey,Europe,Northern Europe,107800,High income: nonOECD,False
+GGY,Guernsey,Europe,Northern Europe,62792,High income: nonOECD,False
+IMN,Isle of Man,Europe,Northern Europe,84584,High income: nonOECD,False
+GBR,United Kingdom,Europe,Northern Europe,66834405,High income: OECD,False
+ARE,United Arab Emirates,Asia,Western Asia,9770529,High income: nonOECD,False
+UKR,Ukraine,Europe,Eastern Europe,44385155,Lower middle income,False
+UGA,Uganda,Africa,Eastern Africa,44269594,Low income,False
+TKM,Turkmenistan,Asia,Central Asia,5942089,Upper middle income,False
+TUR,Turkey,Asia,Western Asia,83429615,Upper middle income,False
+TUN,Tunisia,Africa,Northern Africa,11694719,Upper middle income,False
+TTO,Trinidad and Tobago,North America,Caribbean,1394973,High income: nonOECD,False
+TON,Tonga,Oceania,Polynesia,104494,Lower middle income,False
+TGO,Togo,Africa,Western Africa,8082366,Low income,False
+TLS,Timor-Leste,Asia,South-Eastern Asia,1293119,Lower middle income,False
+THA,Thailand,Asia,South-Eastern Asia,69625582,Upper middle income,True
+TZA,Tanzania,Africa,Eastern Africa,58005463,Low income,True
+TJK,Tajikistan,Asia,Central Asia,9321018,Low income,False
+TWN,Taiwan,Asia,Eastern Asia,23568378,High income: nonOECD,False
+SYR,Syria,Asia,Western Asia,17070135,Lower middle income,False
+CHE,Switzerland,Europe,Western Europe,8574832,High income: OECD,False
+SWE,Sweden,Europe,Northern Europe,10285453,High income: OECD,False
+SWZ,eSwatini,Africa,Southern Africa,1148130,Lower middle income,False
+SUR,Suriname,South America,South America,581363,Upper middle income,False
+SSD,S. Sudan,Africa,Eastern Africa,11062113,Low income,True
+SDN,Sudan,Africa,Northern Africa,42813238,Lower middle income,True
+LKA,Sri Lanka,Asia,Southern Asia,21803000,Lower middle income,True
+ESP,Spain,Europe,Southern Europe,47076781,High income: OECD,False
+KOR,South Korea,Asia,Eastern Asia,51709098,High income: OECD,False
+ZAF,South Africa,Africa,Southern Africa,58558270,Upper middle income,False
+SOM,Somalia,Africa,Eastern Africa,10192317,Low income,True
+SOL,Somaliland,Africa,Eastern Africa,5096159,Lower middle income,False
+SLB,Solomon Is.,Oceania,Melanesia,669823,Lower middle income,False
+SVK,Slovakia,Europe,Eastern Europe,5454073,High income: OECD,False
+SVN,Slovenia,Europe,Southern Europe,2087946,High income: OECD,False
+SGP,Singapore,Asia,South-Eastern Asia,5703569,High income: nonOECD,False
+SLE,Sierra Leone,Africa,Western Africa,7813215,Low income,False
+SYC,Seychelles,Seven seas (open ocean),Eastern Africa,97625,Upper middle income,False
+SRB,Serbia,Europe,Southern Europe,6944975,Upper middle income,False
+SEN,Senegal,Africa,Western Africa,16296364,Lower middle income,False
+SAU,Saudi Arabia,Asia,Western Asia,34268528,High income: nonOECD,False
+STP,São Tomé and Principe,Africa,Middle Africa,215056,Lower middle income,False
+SMR,San Marino,Europe,Southern Europe,33860,High income: nonOECD,False
+WSM,Samoa,Oceania,Polynesia,197097,Lower middle income,False
+VCT,St. Vin. and Gren.,North America,Caribbean,110589,Upper middle income,False
+LCA,Saint Lucia,North America,Caribbean,182790,Upper middle income,False
+KNA,St. Kitts and Nevis,North America,Caribbean,52834,High income: nonOECD,False
+RWA,Rwanda,Africa,Eastern Africa,12626950,Low income,False
+RUS,Russia,Europe,Eastern Europe,144373535,Upper middle income,False
+ROU,Romania,Europe,Eastern Europe,19356544,Upper middle income,False
+QAT,Qatar,Asia,Western Asia,2832067,High income: nonOECD,False
+PRT,Portugal,Europe,Southern Europe,10269417,High income: OECD,False
+POL,Poland,Europe,Eastern Europe,37970874,High income: OECD,False
+PHL,Philippines,Asia,South-Eastern Asia,108116615,Lower middle income,True
+PER,Peru,South America,South America,32510453,Upper middle income,False
+PRY,Paraguay,South America,South America,7044636,Lower middle income,False
+PNG,Papua New Guinea,Oceania,Melanesia,8776109,Lower middle income,False
+PAN,Panama,North America,Central America,4246439,Upper middle income,False
+PLW,Palau,Oceania,Micronesia,18008,Upper middle income,False
+PAK,Pakistan,Asia,Southern Asia,216565318,Lower middle income,True
+OMN,Oman,Asia,Western Asia,4974986,High income: nonOECD,False
+NOR,Norway,Europe,Northern Europe,5347896,High income: OECD,False
+PRK,North Korea,Asia,Eastern Asia,25666161,Low income,True
+NGA,Nigeria,Africa,Western Africa,200963599,Lower middle income,True
+NER,Niger,Africa,Western Africa,23310715,Low income,True
+NIC,Nicaragua,North America,Central America,6545502,Lower middle income,False
+NZL,New Zealand,Oceania,Australia and New Zealand,4917000,High income: OECD,False
+NIU,Niue,Oceania,Polynesia,1620,Upper middle income,False
+COK,Cook Is.,Oceania,Polynesia,17459,Upper middle income,False
+NLD,Netherlands,Europe,Western Europe,17332850,High income: OECD,False
+ABW,Aruba,North America,Caribbean,106314,High income: nonOECD,False
+CUW,Curaçao,North America,Caribbean,157538,High income: nonOECD,False
+NPL,Nepal,Asia,Southern Asia,28608710,Low income,True
+NRU,Nauru,Oceania,Micronesia,12581,Lower middle income,False
+NAM,Namibia,Africa,Southern Africa,2494530,Upper middle income,True
+MOZ,Mozambique,Africa,Eastern Africa,30366036,Low income,True
+MAR,Morocco,Africa,Northern Africa,36471769,Lower middle income,False
+ESH,W. Sahara,Africa,Northern Africa,603253,Low income,False
+MNE,Montenegro,Europe,Southern Europe,622137,Upper middle income,False
+MNG,Mongolia,Asia,Eastern Asia,3225167,Lower middle income,False
+MDA,Moldova,Europe,Eastern Europe,2657637,Lower middle income,False
+MCO,Monaco,Europe,Western Europe,38964,High income: nonOECD,False
+MEX,Mexico,North America,Central America,127575529,Upper middle income,False
+MUS,Mauritius,Seven seas (open ocean),Eastern Africa,1265711,Upper middle income,False
+MRT,Mauritania,Africa,Western Africa,4525696,Low income,False
+MLT,Malta,Europe,Southern Europe,502653,High income: nonOECD,False
+MLI,Mali,Africa,Western Africa,19658031,Low income,True
+MDV,Maldives,Seven seas (open ocean),Southern Asia,530953,Upper middle income,False
+MYS,Malaysia,Asia,South-Eastern Asia,31949777,Upper middle income,False
+MWI,Malawi,Africa,Eastern Africa,18628747,Low income,True
+MDG,Madagascar,Africa,Eastern Africa,26969307,Low income,True
+MKD,North Macedonia,Europe,Southern Europe,2083459,Upper middle income,False
+LUX,Luxembourg,Europe,Western Europe,619896,High income: OECD,False
+LTU,Lithuania,Europe,Northern Europe,2786844,Upper middle income,False
+LIE,Liechtenstein,Europe,Western Europe,38019,High income: nonOECD,False
+LBY,Libya,Africa,Northern Africa,6777452,Upper middle income,False
+LBR,Liberia,Africa,Western Africa,4937374,Low income,False
+LSO,Lesotho,Africa,Southern Africa,2125268,Lower middle income,False
+LBN,Lebanon,Asia,Western Asia,6855713,Upper middle income,False
+LVA,Latvia,Europe,Northern Europe,1912789,Upper middle income,False
+LAO,Laos,Asia,South-Eastern Asia,7169455,Lower middle income,True
+KGZ,Kyrgyzstan,Asia,Central Asia,6456900,Low income,False
+KWT,Kuwait,Asia,Western Asia,4207083,High income: nonOECD,False
+KOS,Kosovo,Europe,Southern Europe,1794248,Lower middle income,False
+KIR,Kiribati,Oceania,Micronesia,117606,Lower middle income,False
+KEN,Kenya,Africa,Eastern Africa,52573973,Low income,False
+KAZ,Kazakhstan,Asia,Central Asia,18513930,Upper middle income,False
+JOR,Jordan,Asia,Western Asia,10101694,Upper middle income,False
+JPN,Japan,Asia,Eastern Asia,126264931,High income: OECD,False
+JAM,Jamaica,North America,Caribbean,2948279,Upper middle income,False
+ITA,Italy,Europe,Southern Europe,60297396,High income: OECD,False
+ISR,Israel,Asia,Western Asia,9053300,High income: OECD,False
+PSE,Palestine,Asia,Western Asia,4685306,Lower middle income,False
+IRL,Ireland,Europe,Northern Europe,4941444,High income: OECD,False
+IRQ,Iraq,Asia,Western Asia,39309783,Lower middle income,True
+IRN,Iran,Asia,Southern Asia,82913906,Upper middle income,False
+IDN,Indonesia,Asia,South-Eastern Asia,270625568,Lower middle income,False
+IND,India,Asia,Southern Asia,1366417754,Lower middle income,False
+ISL,Iceland,Europe,Northern Europe,361313,High income: OECD,False
+HUN,Hungary,Europe,Eastern Europe,9769949,High income: OECD,False
+HND,Honduras,North America,Central America,9746117,Lower middle income,True
+HTI,Haiti,North America,Caribbean,11263077,Low income,True
+GUY,Guyana,South America,South America,782766,Lower middle income,False
+GNB,Guinea-Bissau,Africa,Western Africa,1920922,Low income,False
+GIN,Guinea,Africa,Western Africa,12771246,Low income,False
+GTM,Guatemala,North America,Central America,16604026,Lower middle income,False
+GRD,Grenada,North America,Caribbean,112003,Upper middle income,False
+GRC,Greece,Europe,Southern Europe,10716322,High income: OECD,False
+GHA,Ghana,Africa,Western Africa,30417856,Lower middle income,False
+DEU,Germany,Europe,Western Europe,83132799,High income: OECD,False
+GEO,Georgia,Asia,Western Asia,3720382,Lower middle income,False
+GMB,Gambia,Africa,Western Africa,2347706,Low income,False
+GAB,Gabon,Africa,Middle Africa,2172579,Upper middle income,False
+FRA,France,Europe,Western Europe,67059887,High income: OECD,False
+SPM,St. Pierre and Miquelon,North America,Northern America,5997,Upper middle income,False
+WLF,Wallis and Futuna Is.,Oceania,Polynesia,11558,Lower middle income,False
+MAF,St-Martin,North America,Caribbean,38002,High income: nonOECD,False
+BLM,St-Barthélemy,North America,Caribbean,9961,High income: OECD,False
+PYF,Fr. Polynesia,Oceania,Polynesia,279287,High income: nonOECD,False
+NCL,New Caledonia,Oceania,Melanesia,287800,High income: nonOECD,False
+ATF,Fr. S. Antarctic Lands,Seven seas (open ocean),Seven seas (open ocean),140,High income: nonOECD,False
+ALA,Åland,Europe,Northern Europe,29884,High income: OECD,False
+FIN,Finland,Europe,Northern Europe,5520314,High income: OECD,False
+FJI,Fiji,Oceania,Melanesia,889953,Lower middle income,False
+ETH,Ethiopia,Africa,Eastern Africa,112078730,Low income,False
+EST,Estonia,Europe,Northern Europe,1326590,High income: OECD,False
+ERI,Eritrea,Africa,Eastern Africa,6081196,Low income,False
+GNQ,Eq. Guinea,Africa,Middle Africa,1355986,High income: nonOECD,False
+SLV,El Salvador,North America,Central America,6453553,Lower middle income,False
+EGY,Egypt,Africa,Northern Africa,100388073,Lower middle income,False
+ECU,Ecuador,South America,South America,17373662,Upper middle income,False
+DOM,Dominican Rep.,North America,Caribbean,10738958,Upper middle income,False
+DMA,Dominica,North America,Caribbean,71808,Upper middle income,False
+DJI,Djibouti,Africa,Eastern Africa,973560,Lower middle income,False
+GRL,Greenland,North America,Northern America,56225,High income: nonOECD,False
+FRO,Faeroe Is.,Europe,Northern Europe,48678,High income: nonOECD,False
+DNK,Denmark,Europe,Northern Europe,5818553,High income: OECD,False
+CZE,Czechia,Europe,Eastern Europe,10669709,High income: OECD,False
+CYN,N. Cyprus,Asia,Western Asia,326000,Upper middle income,False
+CYP,Cyprus,Asia,Western Asia,1198575,High income: nonOECD,False
+CUB,Cuba,North America,Caribbean,11333483,Upper middle income,False
+HRV,Croatia,Europe,Southern Europe,4067500,High income: nonOECD,False
+CIV,Côte d'Ivoire,Africa,Western Africa,25716544,Lower middle income,False
+CRI,Costa Rica,North America,Central America,5047561,Upper middle income,False
+COD,Dem. Rep. Congo,Africa,Middle Africa,86790567,Low income,True
+COG,Congo,Africa,Middle Africa,5380508,Lower middle income,False
+COM,Comoros,Africa,Eastern Africa,850886,Low income,False
+COL,Colombia,South America,South America,50339443,Upper middle income,True
+CHN,China,Asia,Eastern Asia,1397715000,Upper middle income,False
+MAC,Macao,Asia,Eastern Asia,640445,High income: nonOECD,False
+HKG,Hong Kong,Asia,Eastern Asia,7507400,High income: nonOECD,False
+CHL,Chile,South America,South America,18952038,Upper middle income,False
+TCD,Chad,Africa,Middle Africa,15946876,Low income,True
+CAF,Central African Rep.,Africa,Middle Africa,4745185,Low income,True
+CPV,Cabo Verde,Africa,Western Africa,549935,Lower middle income,False
+CAN,Canada,North America,Northern America,37589262,High income: OECD,False
+CMR,Cameroon,Africa,Middle Africa,25876380,Lower middle income,True
+KHM,Cambodia,Asia,South-Eastern Asia,16486542,Low income,True
+MMR,Myanmar,Asia,South-Eastern Asia,54045420,Low income,True
+BDI,Burundi,Africa,Eastern Africa,11530580,Low income,True
+BFA,Burkina Faso,Africa,Western Africa,20321378,Low income,True
+BGR,Bulgaria,Europe,Eastern Europe,6975761,Upper middle income,False
+BRN,Brunei,Asia,South-Eastern Asia,433285,High income: nonOECD,False
+BRA,Brazil,South America,South America,211049527,Upper middle income,False
+BWA,Botswana,Africa,Southern Africa,2303697,Upper middle income,False
+BIH,Bosnia and Herz.,Europe,Southern Europe,3301000,Upper middle income,False
+BOL,Bolivia,South America,South America,11513100,Lower middle income,False
+BTN,Bhutan,Asia,Southern Asia,763092,Lower middle income,False
+BEN,Benin,Africa,Western Africa,11801151,Low income,False
+BLZ,Belize,North America,Central America,390353,Lower middle income,False
+BEL,Belgium,Europe,Western Europe,11484055,High income: OECD,False
+BLR,Belarus,Europe,Eastern Europe,9466856,Upper middle income,False
+BRB,Barbados,North America,Caribbean,287025,High income: nonOECD,False
+BGD,Bangladesh,Asia,Southern Asia,163046161,Low income,True
+BHR,Bahrain,Asia,Western Asia,1641172,High income: nonOECD,False
+BHS,Bahamas,North America,Caribbean,389482,High income: nonOECD,False
+AZE,Azerbaijan,Asia,Western Asia,10023318,Upper middle income,False
+AUT,Austria,Europe,Western Europe,8877067,High income: OECD,False
+AUS,Australia,Oceania,Australia and New Zealand,25364307,High income: OECD,False
+HMD,Heard I. and McDonald Is.,Seven seas (open ocean),Seven seas (open ocean),0,Low income,False
+NFK,Norfolk Island,Oceania,Australia and New Zealand,2169,Lower middle income,False
+ARM,Armenia,Asia,Western Asia,2957731,Lower middle income,False
+ARG,Argentina,South America,South America,44938712,Upper middle income,False
+ATG,Antigua and Barb.,North America,Caribbean,97118,Upper middle income,False
+AGO,Angola,Africa,Middle Africa,31825295,Upper middle income,True
+AND,Andorra,Europe,Southern Europe,77142,High income: nonOECD,False
+DZA,Algeria,Africa,Northern Africa,43053054,Upper middle income,False
+ALB,Albania,Europe,Southern Europe,2854191,Lower middle income,False
+AFG,Afghanistan,Asia,Southern Asia,38041754,Low income,True
+KAS,Siachen Glacier,Asia,Southern Asia,6000,Lower middle income,False
+ATA,Antarctica,Antarctica,Antarctica,4490,High income: nonOECD,False
+SXM,Sint Maarten,North America,Caribbean,40733,High income: nonOECD,False
+TUV,Tuvalu,Oceania,Polynesia,11646,Upper middle income,False
+OCEAN,Open ocean,Ocean,Open ocean,0,,False

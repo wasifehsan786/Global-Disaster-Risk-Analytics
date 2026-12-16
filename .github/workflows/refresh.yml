@@ -1,0 +1,34 @@
+name: monthly refresh
+
+on:
+  schedule:
+    - cron: "17 3 2 * *"   # 03:17 UTC on the 2nd of every month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Download the latest USGS earthquakes and rebuild
+        run: python -m disaster.pipeline --download
+      - name: Data and method tests
+        run: pytest -q
+      - name: Commit the refreshed data
+        run: |
+          git config user.name "Wasif Ehsan"
+          git config user.email "wasifehsan2864@gmail.com"
+          git add data docs/key_numbers.md
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Data: monthly earthquake refresh $(date -u +%Y-%m-%d)"
+          git push

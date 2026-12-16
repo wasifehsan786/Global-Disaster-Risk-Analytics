@@ -1,0 +1,39 @@
+risk_rank,iso3,country,region,income_group,population,risk_index,risk_class,main_hazard,flood_score,earthquake_score,avg_exposed,peak_exposed,avg_share_exposed_pct,peak_share_exposed_pct,m5_events,m5_per_year,m6_shallow,max_magnitude,periods_reported
+1,MMR,Myanmar,South-Eastern Asia,Low income,54045420,91.4,High,Both,86.8,96.1,2149114.8,4261713,3.976,7.885,23.0,9.39,2.0,7.7,45
+2,BGD,Bangladesh,Southern Asia,Low income,163046161,90.1,High,Flood,98.7,81.6,10419309.844,23758774,6.39,14.572,2.0,0.82,0.0,5.4,45
+3,PHL,Philippines,South-Eastern Asia,Lower middle income,108116615,88.8,High,Earthquake,77.6,100.0,3558070.356,6264051,3.291,5.794,228.0,93.05,12.0,7.8,45
+4,VNM,Vietnam,South-Eastern Asia,Lower middle income,96462106,80.9,High,Flood,90.8,71.1,4478665.75,7783690,4.643,8.069,1.0,0.41,0.0,5.1,40
+5,MDG,Madagascar,Eastern Africa,Low income,26969307,77.6,High,Both,77.6,77.6,890779.714,1405983,3.303,5.213,1.0,0.41,0.0,5.3,35
+6,PAK,Pakistan,Southern Asia,Lower middle income,216565318,75.0,High,Earthquake,60.5,89.5,3318604.756,10918864,1.532,5.042,11.0,4.49,0.0,5.6,45
+7,VEN,Venezuela,South America,Upper middle income,28515829,66.4,High,Earthquake,43.4,89.5,385886.885,777357,1.353,2.726,6.0,2.45,2.0,6.3,26
+8,NPL,Nepal,Southern Asia,Low income,28608710,62.5,High,Earthquake,53.9,71.1,264561.622,2194870,0.925,7.672,2.0,0.82,0.0,5.0,45
+9,COL,Colombia,South America,Upper middle income,50339443,57.2,High,Earthquake,22.4,92.1,467097.467,703028,0.928,1.397,11.0,4.49,1.0,6.3,45
+10,AGO,Angola,Middle Africa,Upper middle income,31825295,55.9,High,Earthquake,40.8,71.1,330884.162,929002,1.04,2.919,1.0,0.41,0.0,5.1,37
+11,AFG,Afghanistan,Southern Asia,Low income,38041754,51.3,High,Earthquake,6.6,96.1,98714.806,264244,0.259,0.695,31.0,12.65,2.0,6.4,31
+11,TZA,Tanzania,Eastern Africa,Low income,58005463,51.3,High,Earthquake,21.1,81.6,492141.583,893333,0.848,1.54,4.0,1.63,0.0,5.3,36
+13,KHM,Cambodia,South-Eastern Asia,Low income,16486542,49.3,High,Flood,98.7,0.0,950428.268,2531018,5.765,15.352,0.0,0.0,0.0,0.0,41
+14,YEM,Yemen,Western Asia,Lower middle income,29161922,48.0,Medium,Earthquake,13.2,82.9,197148.233,294283,0.676,1.009,5.0,2.04,0.0,5.3,30
+15,PRK,North Korea,Eastern Asia,Low income,25666161,45.4,Medium,Flood,90.8,0.0,936543.5,3421811,3.649,13.332,0.0,0.0,0.0,4.1,24
+16,HND,Honduras,Central America,Lower middle income,9746117,43.4,Medium,Earthquake,13.2,73.7,65610.189,101584,0.673,1.042,1.0,0.41,0.0,5.2,37
+17,SSD,S. Sudan,Eastern Africa,Low income,11062113,42.8,Medium,Flood,85.5,0.0,457790.489,847879,4.138,7.665,0.0,0.0,0.0,0.0,45
+18,MLI,Mali,Western Africa,Low income,19658031,42.1,Medium,Flood,84.2,0.0,544851.356,1616447,2.772,8.223,0.0,0.0,0.0,0.0,45
+18,TCD,Chad,Middle Africa,Low income,15946876,42.1,Medium,Flood,84.2,0.0,418256.133,1346193,2.623,8.442,0.0,0.0,0.0,4.4,45
+20,BDI,Burundi,Eastern Africa,Low income,11530580,40.1,Medium,Earthquake,6.6,73.7,31484.656,71929,0.273,0.624,1.0,0.41,0.0,5.2,32
+21,LAO,Laos,South-Eastern Asia,Lower middle income,7169455,34.9,Medium,Flood,69.7,0.0,177239.951,352672,2.472,4.919,0.0,0.0,0.0,4.4,41
+22,HTI,Haiti,Caribbean,Low income,11263077,34.2,Medium,Flood,68.4,0.0,197094.8,843343,1.75,7.488,0.0,0.0,0.0,4.3,45
+23,IRQ,Iraq,Western Asia,Lower middle income,39309783,32.9,Medium,Flood,65.8,0.0,878132.355,1783387,2.234,4.537,0.0,0.0,0.0,4.6,31
+24,CMR,Cameroon,Middle Africa,Lower middle income,25876380,32.2,Medium,Flood,64.5,0.0,480697.6,1245393,1.858,4.813,0.0,0.0,0.0,0.0,45
+25,THA,Thailand,South-Eastern Asia,Upper middle income,69625582,31.6,Medium,Flood,63.2,0.0,1540353.775,3108487,2.212,4.465,0.0,0.0,0.0,4.2,40
+26,MOZ,Mozambique,Eastern Africa,Low income,30366036,28.9,Low,Flood,57.9,0.0,559668.044,969600,1.843,3.193,0.0,0.0,0.0,4.8,45
+27,SDN,Sudan,Northern Africa,Lower middle income,42813238,26.3,Low,Flood,52.6,0.0,607538.644,1789961,1.419,4.181,0.0,0.0,0.0,4.5,45
+27,LKA,Sri Lanka,Southern Asia,Lower middle income,21803000,26.3,Low,Flood,52.6,0.0,367916.143,686679,1.687,3.149,0.0,0.0,0.0,0.0,35
+29,SOM,Somalia,Eastern Africa,Low income,10192317,25.0,Low,Flood,50.0,0.0,161793.133,320361,1.587,3.143,0.0,0.0,0.0,4.6,45
+30,NGA,Nigeria,Western Africa,Lower middle income,200963599,23.7,Low,Flood,47.4,0.0,2323678.489,6416280,1.156,3.193,0.0,0.0,0.0,0.0,45
+31,ZMB,Zambia,Eastern Africa,Lower middle income,17861030,18.4,Low,Flood,36.8,0.0,176674.333,479774,0.989,2.686,0.0,0.0,0.0,4.7,36
+32,CAF,Central African Rep.,Middle Africa,Low income,4745185,16.4,Low,Flood,32.9,0.0,44468.022,90167,0.937,1.9,0.0,0.0,0.0,0.0,45
+33,MWI,Malawi,Eastern Africa,Low income,18628747,15.8,Low,Flood,31.6,0.0,215102.108,315216,1.155,1.692,0.0,0.0,0.0,4.6,37
+33,NER,Niger,Western Africa,Low income,23310715,15.8,Low,Flood,31.6,0.0,222734.444,439539,0.956,1.886,0.0,0.0,0.0,0.0,45
+35,BFA,Burkina Faso,Western Africa,Low income,20321378,11.8,Low,Neither high,23.7,0.0,157355.578,376726,0.774,1.854,0.0,0.0,0.0,0.0,45
+36,COD,Dem. Rep. Congo,Middle Africa,Low income,86790567,10.5,Low,Neither high,21.1,0.0,654910.289,1519206,0.755,1.75,0.0,0.0,0.0,4.7,45
+36,NAM,Namibia,Southern Africa,Upper middle income,2494530,10.5,Low,Neither high,21.1,0.0,13263.972,47068,0.532,1.887,0.0,0.0,0.0,0.0,36
+38,ZWE,Zimbabwe,Eastern Africa,Low income,14645468,1.3,Low,Neither high,2.6,0.0,23281.911,69342,0.159,0.473,0.0,0.0,0.0,4.9,45

@@ -1,0 +1,12 @@
+[project]
+name = "disaster"
+version = "1.0.0"
+description = "Global earthquake and flood risk analytics"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
