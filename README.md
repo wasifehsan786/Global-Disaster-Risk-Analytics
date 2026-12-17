@@ -22,6 +22,23 @@ Earthquakes 1 Jan 2024 – 14 Jun 2026 (65,900 events, M2.5+). Floods 1 Jul 2024
 
 ![Risk matrix](images/risk_matrix.png)
 
+## Power BI report
+One file, [`powerbi/Disaster_Risk.pbix`](powerbi/Disaster_Risk.pbix), five pages. It reads the tables in `data/marts` from this repository, so **Refresh** picks up each monthly update.
+
+| Page | What it answers |
+|---|---|
+| Overview | How many people floods reach, how active the earth was, and which countries face both |
+| Earthquakes | Where the hotspots and seismic zones are, how big and deep the events were, main shocks vs aftershocks |
+| Floods | When exposure peaks, which countries and districts carry it, which districts flood every period |
+| Risk | Each country's flood and earthquake scores, its risk class and main hazard |
+| Country | One country on both hazards (also opened by right-click → Drill through from any page) |
+
+![Overview](images/pbi_overview.png)
+![Earthquakes](images/pbi_earthquakes.png)
+![Floods](images/pbi_floods.png)
+![Risk](images/pbi_risk.png)
+![Country](images/pbi_country.png)
+
 ## What was wrong in the source data, and fixed
 - **Swapped dates:** 8 of 45 flood periods had day and month swapped (`2024-01-07` for 1 July 2024), which made periods look seven months long. Rebuilt from the end date and checked: every period is a half-month and none overlap.
 - **Double counting:** adding `pop_exposed` across periods gives 1.66 billion, the same people counted up to 45 times. Exposure is reported per period (average and peak).
