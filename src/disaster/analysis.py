@@ -86,7 +86,9 @@ def seismic_zones(eq: pd.DataFrame, min_mag: float = 4.5, eps_km: float = 75, mi
     X = np.radians(e[["latitude", "longitude"]].values)
     lab = DBSCAN(eps=eps_km / 6371, min_samples=min_events, metric="haversine", algorithm="ball_tree").fit_predict(X)
     z = pd.DataFrame({"event_id": e["event_id"].values, "zone": lab})
-    order = z[z["zone"] >= 0]["zone"].value_counts().index
+    # Size order with ties broken by DBSCAN label, so zone numbers never depend on sort internals
+    counts = z[z["zone"] >= 0]["zone"].value_counts().rename_axis("label").reset_index(name="n")
+    order = counts.sort_values(["n", "label"], ascending=[False, True], kind="stable")["label"]
     z["zone"] = z["zone"].map({old: new for new, old in enumerate(order, start=1)}).fillna(0).astype(int)
     return z
 
@@ -117,7 +119,7 @@ def hex_hotspots(eq: pd.DataFrame, res: int = 3, min_mag: float = 4.5) -> pd.Dat
     g["latitude"], g["longitude"] = [c[0] for c in cen], [c[1] for c in cen]
     g["energy_share_pct"] = 100 * g["energy_j"] / g["energy_j"].sum()
     g["rank"] = g["events"].rank(ascending=False, method="first").astype(int)
-    return g.sort_values("events", ascending=False, ignore_index=True)
+    return g.sort_values(["events", "h3"], ascending=[False, True], kind="stable", ignore_index=True)
 
 
 def region_stats(eq: pd.DataFrame, countries: pd.DataFrame) -> pd.DataFrame:
@@ -129,7 +131,7 @@ def region_stats(eq: pd.DataFrame, countries: pd.DataFrame) -> pd.DataFrame:
         b, se, n = b_value(g["magnitude"], mc)
         rows.append({"region": reg, "events": len(g), "m5_plus": int((g["magnitude"] >= 5).sum()),
                      "max_magnitude": g["magnitude"].max(), "mc": round(mc, 1), "b_value": b, "b_se": se, "events_above_mc": n})
-    return pd.DataFrame(rows).sort_values("events", ascending=False, ignore_index=True)
+    return pd.DataFrame(rows).sort_values(["events", "region"], ascending=[False, True], kind="stable", ignore_index=True)
 
 
 def flood_period_totals(fl: pd.DataFrame, periods: pd.DataFrame) -> pd.DataFrame:
@@ -148,4 +150,5 @@ def district_persistence(fl: pd.DataFrame, periods: pd.DataFrame) -> pd.DataFram
         avg_exposed=("population_exposed", "mean"), peak_exposed=("population_exposed", "max"),
         avg_area_flooded_pct=("area_flooded_pct", "mean")).reset_index().merge(n, on="iso3")
     d["persistence_pct"] = 100 * d["periods_with_exposure"] / d["periods_reported"]
-    return d.sort_values("avg_exposed", ascending=False, ignore_index=True)
+    return d.sort_values(["avg_exposed", "iso3", "admin2_code"], ascending=[False, True, True], kind="stable",
+                         ignore_index=True)
