@@ -1,7 +1,9 @@
 # Global Disaster Risk Analytics
 
 **Earthquakes and floods in one view: where they strike, how many people they reach, and which countries face both.**
-Geospatial pipeline (GeoPandas, H3, PostGIS) on the USGS earthquake catalogue and district-level flood exposure for 38 countries, refreshed every month, with a country risk index and a Power BI report.
+Geospatial pipeline (GeoPandas, H3, PostGIS) on the USGS earthquake catalogue and district-level flood exposure for 38 countries from FAO's EVE global flood monitoring system, refreshed every month, with a country risk index and a Power BI report.
+
+**Who it is for:** the catastrophe-risk team of an insurer or reinsurer writing property and crop cover in South and Southeast Asia and other emerging markets. Their decisions: where exposure piles up, when in the year it peaks, and which countries need tighter accumulation limits or more reinsurance. Humanitarian teams can use the same view for preparedness (see the [recommendation memo](docs/recommendation_memo.md)).
 
 ![build](https://github.com/wasifehsan786/Global-Disaster-Risk-Analytics/actions/workflows/ci.yml/badge.svg)
 ![refresh](https://github.com/wasifehsan786/Global-Disaster-Risk-Analytics/actions/workflows/refresh.yml/badge.svg)
@@ -11,16 +13,29 @@ Geospatial pipeline (GeoPandas, H3, PostGIS) on the USGS earthquake catalogue an
 ## Key findings
 Earthquakes 1 Jan 2024 – 14 Jun 2026 (65,900 events, M2.5+). Floods 1 Jul 2024 – 31 May 2026 (45 half-month periods). All numbers: [`docs/key_numbers.md`](docs/key_numbers.md).
 
-| | Finding |
+| # | Finding |
 |---|---|
-| 🌊 | **37.0 million people** were exposed to floods in an average half-month, peaking at **65.2 million** on 1–15 Sep 2025. September is the worst month every year. |
-| 🇧🇩 | **Bangladesh** averages **10.4 million** people exposed per half-month (6.4% of its population); 2,766 of 7,330 districts were flooded in every period they were monitored. |
-| 🌋 | The **M8.8 Kamchatka** earthquake of 29 Jul 2025 released **73%** of all seismic energy in the period. |
-| 🔁 | **Two thirds** of M4.5+ events belong to aftershock or foreshock sequences, so raw counts overstate independent hazard. |
-| 📏 | The catalogue is complete from **M2.8 in North America** but only from **M4.6** elsewhere: regions are compared from M4.5. |
-| ⚠️ | **Myanmar, Bangladesh and the Philippines** top the combined risk index; 13 of 38 countries are in the High class. |
+| 1 | **37.0 million people** were exposed to floods in an average half-month, peaking at **65.2 million** on 1–15 Sep 2025. September is the worst month every year. |
+| 2 | **Bangladesh** averages **10.4 million** people exposed per half-month (6.4% of its population). Across all 38 countries, **2,766 of 7,330 districts** had people exposed in every period they were monitored. |
+| 3 | The **M8.8 Kamchatka** earthquake of 29 Jul 2025 released **73%** of all seismic energy in the period. |
+| 4 | **Two thirds** of M4.5+ events belong to aftershock or foreshock sequences, so raw counts overstate independent hazard. |
+| 5 | The catalogue is complete from **M2.8 in North America** but only from **M4.6** elsewhere: regions are compared from M4.5. |
+| 6 | **Myanmar, Bangladesh and the Philippines** top the combined risk index; 13 of 38 countries are in the High class. |
 
 ![Risk matrix](images/risk_matrix.png)
+
+## What an insurer does with this
+
+| Finding | Underwriting or risk decision |
+|---|---|
+| Flood exposure peaks every September | Price seasonal flood and crop cover on the September peak, not the annual average, and review limits before the monsoon |
+| 2,766 districts were exposed in every monitored period | Treat them as known accumulations: cap sums insured or require mitigation, instead of pricing them as random events |
+| Bangladesh averages 10.4 million people exposed per half-month | The largest flood accumulation in the group, so the first candidate for an accumulation limit and reinsurance |
+| Two thirds of M4.5+ events belong to sequences | The event definition (hours clause) decides whether a main shock and its aftershocks count as one loss; compare regions on declustered counts |
+| One earthquake released 73% of the period's seismic energy | Seismic loss is driven by rare large events, so use magnitude and energy views rather than event counts |
+| Myanmar, Bangladesh and the Philippines lead both hazards | Flood and earthquake accumulations sit in the same countries; check both before writing property cover there |
+
+This project ranks exposure; it does not price policies. Insured values, premiums and claims are not in the public data.
 
 ## Power BI report
 One file, [`powerbi/Disaster_Risk.pbix`](powerbi/Disaster_Risk.pbix), five pages. It reads the tables in `data/marts` from this repository, so **Refresh** picks up each monthly update.
@@ -59,7 +74,7 @@ One file, [`powerbi/Disaster_Risk.pbix`](powerbi/Disaster_Risk.pbix), five pages
 ```mermaid
 flowchart LR
     A[USGS API<br/>monthly] --> T[Python pipeline<br/>clean · fix dates · geodesic join]
-    B[Flood exposure<br/>admin 2] --> T
+    B[FAO flood exposure<br/>admin 2, via HDX] --> T
     N[Natural Earth] --> T
     T --> X[Analysis<br/>Mc · b-value · Gardner-Knopoff<br/>DBSCAN · H3 · risk index]
     X --> M[(CSV marts)]

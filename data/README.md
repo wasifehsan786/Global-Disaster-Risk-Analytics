@@ -11,7 +11,7 @@
 | Data | Publisher | Coverage | Licence |
 |---|---|---|---|
 | Earthquakes | U.S. Geological Survey, ComCat via the FDSN event web service (`earthquake.usgs.gov/fdsnws/event/1`) | Worldwide, M2.5+, from 1 Jan 2024; refreshed monthly | Public domain |
-| Flood exposure | Half-month flood exposure by district (admin level 2): flooded area, flooded cropland and population exposed | 38 countries, 1 Jul 2024 – 31 May 2026 | See source |
+| Flood exposure | FAO, EVE Global Flood Monitoring System, published on the Humanitarian Data Exchange ([data.humdata.org/dataset/fao-eve-global-flood-monitoring-system](https://data.humdata.org/dataset/fao-eve-global-flood-monitoring-system)). Half-month flood exposure by district (admin level 2): flooded area, flooded cropland and population exposed | 38 countries, 1 Jul 2024 – 31 May 2026 | See the HDX dataset page |
 | Country borders and population | Natural Earth 1:50m Admin 0 countries | 240 countries | Public domain |
 
 ## Known issues in the flood source (fixed in the pipeline)
